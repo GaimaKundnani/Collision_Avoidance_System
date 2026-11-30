@@ -1,4 +1,3 @@
-# Collision_Avoidance_System
 Smart Collision Avoidance System using Machine Learning and Computer Vision
 **Introduction:** 
 Road accidents continue to be a worldwide problem, commonly caused by human error, reduced
